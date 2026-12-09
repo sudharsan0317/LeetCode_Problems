@@ -11,6 +11,7 @@ The Leetcode problems i do daily will be pushed into github
 ## Dynamic Programming
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0152-maximum-product-subarray) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Greedy
 |  |
@@ -19,6 +20,7 @@ The Leetcode problems i do daily will be pushed into github
 ## Array
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0229-majority-element-ii) |
 | [2256-minimum-average-difference](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
 ## Hash Table
