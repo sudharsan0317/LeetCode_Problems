@@ -8,6 +8,7 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3983-subsequence-after-one-replacement](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -49,6 +50,7 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0075-sort-colors) |
+| [3983-subsequence-after-one-replacement](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Quicksort
 |  |
 | ------- |
