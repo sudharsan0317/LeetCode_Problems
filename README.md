@@ -26,6 +26,7 @@ The Leetcode problems i do daily will be pushed into github
 | [0075-sort-colors](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0229-majority-element-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
@@ -63,4 +64,16 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0075-sort-colors) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1992-find-all-groups-of-farmland) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
