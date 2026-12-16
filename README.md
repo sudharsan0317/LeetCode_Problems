@@ -15,6 +15,7 @@ The Leetcode problems i do daily will be pushed into github
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0152-maximum-product-subarray) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
 | ------- |
@@ -28,6 +29,7 @@ The Leetcode problems i do daily will be pushed into github
 | [0229-majority-element-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0229-majority-element-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2256-minimum-average-difference](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
