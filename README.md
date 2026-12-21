@@ -8,12 +8,14 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1844-replace-all-digits-with-characters) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3983-subsequence-after-one-replacement](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0152-maximum-product-subarray) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
