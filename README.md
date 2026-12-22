@@ -10,6 +10,7 @@ The Leetcode problems i do daily will be pushed into github
 | [1844-replace-all-digits-with-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -23,6 +24,7 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
 | ------- |
@@ -40,6 +42,7 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0229-majority-element-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -48,10 +51,12 @@ The Leetcode problems i do daily will be pushed into github
 | [0075-sort-colors](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0229-majority-element-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0229-majority-element-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
