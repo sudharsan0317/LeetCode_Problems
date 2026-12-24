@@ -101,4 +101,12 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
