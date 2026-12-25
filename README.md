@@ -88,10 +88,12 @@ The Leetcode problems i do daily will be pushed into github
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
@@ -105,8 +107,13 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
