@@ -40,12 +40,14 @@ The Leetcode problems i do daily will be pushed into github
 | [2256-minimum-average-difference](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0229-majority-element-ii) |
 | [2262-total-appeal-of-a-string](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -55,6 +57,7 @@ The Leetcode problems i do daily will be pushed into github
 | [0088-merge-sorted-array](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0229-majority-element-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -116,4 +119,8 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
