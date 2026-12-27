@@ -12,6 +12,7 @@ The Leetcode problems i do daily will be pushed into github
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -111,6 +112,7 @@ The Leetcode problems i do daily will be pushed into github
 | ------- |
 | [0319-bulb-switcher](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -123,4 +125,5 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
