@@ -8,6 +8,7 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
@@ -39,6 +40,7 @@ The Leetcode problems i do daily will be pushed into github
 | [0152-maximum-product-subarray](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0229-majority-element-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2256-minimum-average-difference](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
@@ -49,6 +51,7 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3842-toggle-light-bulbs) |
@@ -66,6 +69,7 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
