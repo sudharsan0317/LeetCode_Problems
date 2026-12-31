@@ -138,6 +138,7 @@ The Leetcode problems i do daily will be pushed into github
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1791-find-center-of-star-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
