@@ -148,4 +148,12 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
