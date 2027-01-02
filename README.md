@@ -7,6 +7,7 @@ The Leetcode problems i do daily will be pushed into github
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -51,6 +52,7 @@ The Leetcode problems i do daily will be pushed into github
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/0229-majority-element-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudharsan0317/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
